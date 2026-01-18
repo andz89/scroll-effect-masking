@@ -1,7 +1,7 @@
 const heroMask = document.querySelector(".hero-mask");
 
 const MIN_RADIUS = 75;
-const MAX_RADIUS = 1500;
+const MAX_RADIUS = 1650;
 
 let currentRadius = MIN_RADIUS;
 
